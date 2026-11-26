@@ -1,0 +1,45 @@
+
+name: deafconnect_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  hand_landmarker: ^3.0.0
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.0+1
+  permission_handler: ^12.0.3
+  http: ^1.6.0
+  url_launcher: ^6.3.2
+  geolocator: ^14.1.2
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sign_model.json
+    - assets/isl/
+
+# DeafConnect launcher icon configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#982E72"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"

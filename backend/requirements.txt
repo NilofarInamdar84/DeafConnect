@@ -1,0 +1,7 @@
+Django==5.2.9
+django-cors-headers>=4.7,<5
+djangorestframework>=3.16,<4
+joblib>=1.5,<2
+mysqlclient>=2.2,<3
+numpy>=2,<3
+scikit-learn==1.9.1
